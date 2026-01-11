@@ -1,4 +1,4 @@
-# taskapp-Symfony
+# Syfylis
 
 Symfony Demo Application
 ========================
